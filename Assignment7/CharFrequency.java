@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 public class CharFrequency {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in)
         String text = scanner.nextLine().toLowerCase();
         int[] frequency = new int[26];
         for (char c : text.toCharArray()) {
@@ -24,3 +24,4 @@ public class CharFrequency {
         scanner.close();
     }
 }
+
